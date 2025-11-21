@@ -1,0 +1,6 @@
+data\UserIO.class
+download\DownloadServlet.class
+util\CookieUtil.class
+com\mycompany\ch07_ex1_download_practice\resources\JavaEE8Resource.class
+business\User.class
+com\mycompany\ch07_ex1_download_practice\JAXRSConfiguration.class
